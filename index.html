@@ -4,35 +4,41 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mahmoud Salama · CEO, Meem Development</title>
-<meta name="description" content="Mahmoud Salama, CEO of Meem Development. Save my contact, call, WhatsApp or email.">
-<meta name="theme-color" content="#14110d">
+<meta name="description" content="Mahmoud Salama, CEO of Meem Development. Save my contact, call, WhatsApp, email or connect on LinkedIn.">
+<meta name="theme-color" content="#140921">
 <meta property="og:title" content="Mahmoud Salama · CEO, Meem Development">
-<meta property="og:description" content="Save my contact, call, WhatsApp or email.">
+<meta property="og:description" content="Save my contact, call, WhatsApp, email or connect on LinkedIn.">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://ma7moudwaddah.github.io/business-card/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314110d'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23d9a65a' text-anchor='middle'%3EMS%3C/text%3E%3C/svg%3E">
+<meta property="og:image" content="https://ma7moudwaddah.github.io/business-card/meem-logo.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237436bb'/%3E%3Cstop offset='1' stop-color='%23b520a3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='800' font-size='26' fill='white' text-anchor='middle'%3EMS%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Raleway:wght@700;800&display=swap" rel="stylesheet">
 <style>
+  /* Palette taken from meemdev.com */
   :root {
-    --ink: #14110d;
-    --ink-2: #1d1914;
-    --line: rgba(240, 230, 214, 0.10);
-    --paper: #f3ece0;
-    --muted: #a89d8c;
-    --gold: #d9a65a;
-    --gold-2: #b9853c;
-    --radius: 18px;
+    --bg: #140921;
+    --surface: #260e42;
+    --purple: #461f72;
+    --grad-a: #7436bb;
+    --grad-b: #b520a3;
+    --pink: #cc3366;
+    --magenta: #ca4ebb;
+    --text: #ffffff;
+    --muted: #d3c9c1;
+    --line: rgba(255, 255, 255, 0.10);
+    --gradient: linear-gradient(112deg, var(--grad-a) 0%, var(--grad-b) 100%);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { height: 100%; }
+  html, body { min-height: 100%; }
   body {
-    font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-family: Barlow, system-ui, -apple-system, "Segoe UI", sans-serif;
     background:
-      radial-gradient(120% 60% at 50% -10%, rgba(217,166,90,0.16), transparent 60%),
-      var(--ink);
-    color: var(--paper);
+      radial-gradient(90% 50% at 85% -5%, rgba(181, 32, 163, 0.30), transparent 60%),
+      radial-gradient(80% 50% at 0% 0%, rgba(116, 54, 187, 0.35), transparent 60%),
+      var(--bg);
+    color: var(--text);
     display: flex;
     justify-content: center;
     padding: max(24px, env(safe-area-inset-top)) 20px max(32px, env(safe-area-inset-bottom));
@@ -42,103 +48,117 @@
 
   .card {
     position: relative;
-    background: linear-gradient(180deg, var(--ink-2), var(--ink));
+    background: linear-gradient(180deg, rgba(70, 31, 114, 0.55), rgba(38, 14, 66, 0.85));
     border: 1px solid var(--line);
     border-radius: 26px;
-    padding: 36px 26px 26px;
+    padding: 30px 26px 26px;
     overflow: hidden;
-    box-shadow: 0 30px 80px -30px rgba(0,0,0,0.7);
+    box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.8);
   }
   .card::before {
     content: "";
-    position: absolute; inset: 0 0 auto 0; height: 3px;
-    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    position: absolute; inset: 0 0 auto 0; height: 4px;
+    background: var(--gradient);
   }
 
-  .monogram {
-    width: 84px; height: 84px; border-radius: 50%;
-    display: grid; place-items: center;
-    border: 1px solid rgba(217,166,90,0.45);
-    background: radial-gradient(circle at 30% 25%, rgba(217,166,90,0.22), transparent 70%);
-    font-family: "Instrument Serif", Georgia, serif;
-    font-size: 36px; letter-spacing: 1px; color: var(--gold);
+  .logo { display: block; width: 150px; height: auto; }
+  .logo-link { display: inline-block; }
+
+  .eyebrow {
+    margin-top: 30px;
+    display: flex; align-items: center; gap: 12px;
+    color: var(--muted); font-size: 13px; font-weight: 500;
+    letter-spacing: 2px; text-transform: uppercase;
   }
+  .eyebrow::before { content: ""; width: 40px; height: 2px; background: var(--magenta); }
+
   h1 {
-    font-family: "Instrument Serif", Georgia, serif;
-    font-weight: 400;
-    font-size: 44px; line-height: 1.02;
-    margin-top: 22px;
+    font-family: Raleway, system-ui, sans-serif;
+    font-weight: 800;
+    font-size: 38px; line-height: 1.05;
+    margin-top: 12px;
   }
-  .role { margin-top: 10px; color: var(--muted); font-size: 15px; }
-  .role strong { color: var(--paper); font-weight: 500; }
+  .role { margin-top: 8px; font-size: 17px; color: var(--muted); }
+  .role strong {
+    font-weight: 600;
+    background: var(--gradient);
+    background: linear-gradient(112deg, #b98cf0, #e86fd2);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
 
   .save {
-    margin-top: 28px;
+    margin-top: 26px;
     display: flex; align-items: center; justify-content: center; gap: 10px;
     width: 100%; padding: 16px;
-    border-radius: var(--radius);
-    background: linear-gradient(180deg, var(--gold), var(--gold-2));
-    color: var(--ink); font-weight: 600; font-size: 16px;
+    border-radius: 30px;
+    background: var(--gradient);
+    color: #fff; font-weight: 600; font-size: 16px; letter-spacing: .3px;
     text-decoration: none;
+    box-shadow: 0 12px 30px -12px rgba(181, 32, 163, 0.7);
     transition: transform .15s ease, filter .15s ease;
   }
-  .save:hover { filter: brightness(1.06); }
+  .save:hover { filter: brightness(1.1); }
   .save:active { transform: scale(0.98); }
 
   .actions {
     margin-top: 12px;
     display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px;
   }
-  .actions a, .actions button {
+  .actions a {
     display: flex; flex-direction: column; align-items: center; gap: 8px;
     padding: 14px 4px 12px;
-    border-radius: var(--radius);
+    border-radius: 18px;
     border: 1px solid var(--line);
-    background: rgba(240,230,214,0.03);
-    color: var(--paper); text-decoration: none;
-    font: 500 12px Inter, system-ui, sans-serif;
-    cursor: pointer;
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text); text-decoration: none;
+    font-size: 13px; font-weight: 500;
     transition: background .15s ease, border-color .15s ease;
   }
-  .actions a:hover, .actions button:hover { background: rgba(217,166,90,0.08); border-color: rgba(217,166,90,0.35); }
-  .actions svg, .save svg { width: 22px; height: 22px; flex: none; }
-  .actions svg { color: var(--gold); }
+  .actions a:hover { background: rgba(202, 78, 187, 0.14); border-color: rgba(202, 78, 187, 0.5); }
+  .actions svg, .save svg, .share svg { width: 22px; height: 22px; flex: none; }
+  .actions svg { color: var(--magenta); }
 
-  .details { margin-top: 24px; border-top: 1px solid var(--line); }
+  .details { margin-top: 22px; border-top: 1px solid var(--line); }
   .details a {
     display: flex; flex-direction: column; gap: 3px;
     padding: 13px 2px;
     border-bottom: 1px solid var(--line);
-    color: var(--paper); text-decoration: none; font-size: 15px;
+    color: var(--text); text-decoration: none; font-size: 16px;
   }
-  .details a span:first-child { color: var(--muted); font-size: 13px; flex: none; }
+  .details a span:first-child { color: var(--muted); font-size: 13px; opacity: .8; }
   .details a span:last-child { overflow-wrap: anywhere; }
-  .details a:hover span:last-child { color: var(--gold); }
+  .details a:hover span:last-child { color: var(--magenta); }
 
-  .qr {
-    margin-top: 24px;
-    display: flex; align-items: center; gap: 16px;
-  }
+  .qr { margin-top: 22px; display: flex; align-items: center; gap: 16px; }
   .qr img {
-    width: 104px; height: 104px; flex: none;
-    background: var(--paper); border-radius: 14px; padding: 6px;
+    width: 108px; height: 108px; flex: none;
+    background: #fff; border-radius: 14px; padding: 6px;
   }
-  .qr p { color: var(--muted); font-size: 13px; line-height: 1.5; }
-  .qr p strong { display: block; color: var(--paper); font-weight: 500; font-size: 14px; margin-bottom: 2px; }
+  .qr strong { display: block; font-weight: 600; font-size: 15px; }
+  .qr p { color: var(--muted); font-size: 14px; line-height: 1.45; margin-top: 2px; }
+  .share {
+    margin-top: 10px;
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 7px 14px; border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.35); background: transparent;
+    color: #fff; font: 500 14px Barlow, system-ui, sans-serif; cursor: pointer;
+  }
+  .share svg { width: 16px; height: 16px; }
+  .share:hover { border-color: var(--magenta); }
 
-  footer { margin-top: 18px; text-align: center; color: var(--muted); font-size: 12px; }
+  footer { margin-top: 18px; text-align: center; color: var(--muted); font-size: 13px; opacity: .8; }
   footer a { color: inherit; }
 
   .toast {
     position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 20px);
-    background: var(--paper); color: var(--ink);
-    padding: 10px 16px; border-radius: 999px; font-size: 14px; font-weight: 500;
+    background: #fff; color: var(--bg);
+    padding: 10px 16px; border-radius: 999px; font-size: 14px; font-weight: 600;
     opacity: 0; transition: opacity .2s ease, transform .2s ease; pointer-events: none;
   }
   .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
   @media (max-width: 360px) {
-    h1 { font-size: 38px; }
+    h1 { font-size: 32px; }
     .actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
@@ -147,7 +167,11 @@
 <body>
 <main>
   <section class="card">
-    <div class="monogram" aria-hidden="true">MS</div>
+    <a class="logo-link" href="https://www.meemdev.com" target="_blank" rel="noopener" aria-label="Meem Development website">
+      <img class="logo" src="meem-logo.png" alt="Meem Development" width="400" height="115">
+    </a>
+
+    <p class="eyebrow">Digital card</p>
     <h1>Mahmoud Salama</h1>
     <p class="role">CEO, <strong>Meem Development</strong></p>
 
@@ -169,24 +193,32 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
         Email
       </a>
-      <button type="button" id="share">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="m16 6-4-4-4 4"/><path d="M12 2v13"/></svg>
-        Share
-      </button>
+      <a href="https://www.linkedin.com/in/mahmoud-waddah-49a9085b/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn
+      </a>
     </nav>
 
     <div class="details">
       <a href="tel:+971501923116"><span>Mobile</span><span>+971 50 192 3116</span></a>
       <a href="mailto:mahmoud.mohamed@meemdev.com"><span>Email</span><span>mahmoud.mohamed@meemdev.com</span></a>
-      <a href="https://meemdev.com" target="_blank" rel="noopener"><span>Company</span><span>meemdev.com</span></a>
+      <a href="https://www.meemdev.com" target="_blank" rel="noopener"><span>Company</span><span>www.meemdev.com</span></a>
+      <a href="https://www.linkedin.com/in/mahmoud-waddah-49a9085b/" target="_blank" rel="noopener"><span>LinkedIn</span><span>linkedin.com/in/mahmoud-waddah</span></a>
     </div>
 
     <div class="qr">
-      <img src="qr.svg" alt="QR code linking to this card" width="104" height="104">
-      <p><strong>Scan to share</strong>Point a phone camera at the code to open this card.</p>
+      <img src="qr.svg" alt="QR code linking to this card" width="108" height="108">
+      <div>
+        <strong>Scan to share</strong>
+        <p>Point a phone camera at the code to open this card.</p>
+        <button type="button" class="share" id="share">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="m16 6-4-4-4 4"/><path d="M12 2v13"/></svg>
+          Share link
+        </button>
+      </div>
     </div>
   </section>
-  <footer>© <span id="y"></span> Meem Development</footer>
+  <footer>© <span id="y"></span> <a href="https://www.meemdev.com" target="_blank" rel="noopener">Meem Development</a></footer>
 </main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>

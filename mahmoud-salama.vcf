@@ -6,6 +6,8 @@ ORG:Meem Development
 TITLE:CEO
 TEL;TYPE=CELL,VOICE:+971501923116
 EMAIL;TYPE=INTERNET,WORK:mahmoud.mohamed@meemdev.com
-URL;TYPE=WORK:https://meemdev.com
+URL;TYPE=WORK:https://www.meemdev.com
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/mahmoud-waddah-49a9085b/
+URL;TYPE=LinkedIn:https://www.linkedin.com/in/mahmoud-waddah-49a9085b/
 NOTE:Digital card: https://ma7moudwaddah.github.io/business-card/
 END:VCARD
