@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mahmoud Salama · CEO, Meem Development</title>
+<meta name="description" content="Mahmoud Salama, CEO of Meem Development. Save my contact, call, WhatsApp or email.">
+<meta name="theme-color" content="#14110d">
+<meta property="og:title" content="Mahmoud Salama · CEO, Meem Development">
+<meta property="og:description" content="Save my contact, call, WhatsApp or email.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://ma7moudwaddah.github.io/business-card/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314110d'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23d9a65a' text-anchor='middle'%3EMS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #14110d;
+    --ink-2: #1d1914;
+    --line: rgba(240, 230, 214, 0.10);
+    --paper: #f3ece0;
+    --muted: #a89d8c;
+    --gold: #d9a65a;
+    --gold-2: #b9853c;
+    --radius: 18px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    background:
+      radial-gradient(120% 60% at 50% -10%, rgba(217,166,90,0.16), transparent 60%),
+      var(--ink);
+    color: var(--paper);
+    display: flex;
+    justify-content: center;
+    padding: max(24px, env(safe-area-inset-top)) 20px max(32px, env(safe-area-inset-bottom));
+    -webkit-font-smoothing: antialiased;
+  }
+  main { width: 100%; max-width: 420px; }
+
+  .card {
+    position: relative;
+    background: linear-gradient(180deg, var(--ink-2), var(--ink));
+    border: 1px solid var(--line);
+    border-radius: 26px;
+    padding: 36px 26px 26px;
+    overflow: hidden;
+    box-shadow: 0 30px 80px -30px rgba(0,0,0,0.7);
+  }
+  .card::before {
+    content: "";
+    position: absolute; inset: 0 0 auto 0; height: 3px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+
+  .monogram {
+    width: 84px; height: 84px; border-radius: 50%;
+    display: grid; place-items: center;
+    border: 1px solid rgba(217,166,90,0.45);
+    background: radial-gradient(circle at 30% 25%, rgba(217,166,90,0.22), transparent 70%);
+    font-family: "Instrument Serif", Georgia, serif;
+    font-size: 36px; letter-spacing: 1px; color: var(--gold);
+  }
+  h1 {
+    font-family: "Instrument Serif", Georgia, serif;
+    font-weight: 400;
+    font-size: 44px; line-height: 1.02;
+    margin-top: 22px;
+  }
+  .role { margin-top: 10px; color: var(--muted); font-size: 15px; }
+  .role strong { color: var(--paper); font-weight: 500; }
+
+  .save {
+    margin-top: 28px;
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    width: 100%; padding: 16px;
+    border-radius: var(--radius);
+    background: linear-gradient(180deg, var(--gold), var(--gold-2));
+    color: var(--ink); font-weight: 600; font-size: 16px;
+    text-decoration: none;
+    transition: transform .15s ease, filter .15s ease;
+  }
+  .save:hover { filter: brightness(1.06); }
+  .save:active { transform: scale(0.98); }
+
+  .actions {
+    margin-top: 12px;
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px;
+  }
+  .actions a, .actions button {
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
+    padding: 14px 4px 12px;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    background: rgba(240,230,214,0.03);
+    color: var(--paper); text-decoration: none;
+    font: 500 12px Inter, system-ui, sans-serif;
+    cursor: pointer;
+    transition: background .15s ease, border-color .15s ease;
+  }
+  .actions a:hover, .actions button:hover { background: rgba(217,166,90,0.08); border-color: rgba(217,166,90,0.35); }
+  .actions svg, .save svg { width: 22px; height: 22px; flex: none; }
+  .actions svg { color: var(--gold); }
+
+  .details { margin-top: 24px; border-top: 1px solid var(--line); }
+  .details a {
+    display: flex; flex-direction: column; gap: 3px;
+    padding: 13px 2px;
+    border-bottom: 1px solid var(--line);
+    color: var(--paper); text-decoration: none; font-size: 15px;
+  }
+  .details a span:first-child { color: var(--muted); font-size: 13px; flex: none; }
+  .details a span:last-child { overflow-wrap: anywhere; }
+  .details a:hover span:last-child { color: var(--gold); }
+
+  .qr {
+    margin-top: 24px;
+    display: flex; align-items: center; gap: 16px;
+  }
+  .qr img {
+    width: 104px; height: 104px; flex: none;
+    background: var(--paper); border-radius: 14px; padding: 6px;
+  }
+  .qr p { color: var(--muted); font-size: 13px; line-height: 1.5; }
+  .qr p strong { display: block; color: var(--paper); font-weight: 500; font-size: 14px; margin-bottom: 2px; }
+
+  footer { margin-top: 18px; text-align: center; color: var(--muted); font-size: 12px; }
+  footer a { color: inherit; }
+
+  .toast {
+    position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 20px);
+    background: var(--paper); color: var(--ink);
+    padding: 10px 16px; border-radius: 999px; font-size: 14px; font-weight: 500;
+    opacity: 0; transition: opacity .2s ease, transform .2s ease; pointer-events: none;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 360px) {
+    h1 { font-size: 38px; }
+    .actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <div class="monogram" aria-hidden="true">MS</div>
+    <h1>Mahmoud Salama</h1>
+    <p class="role">CEO, <strong>Meem Development</strong></p>
+
+    <a class="save" href="mahmoud-salama.vcf" download="Mahmoud Salama.vcf">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
+      Save contact
+    </a>
+
+    <nav class="actions" aria-label="Contact">
+      <a href="tel:+971501923116">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+        Call
+      </a>
+      <a href="https://wa.me/971501923116" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+        WhatsApp
+      </a>
+      <a href="mailto:mahmoud.mohamed@meemdev.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        Email
+      </a>
+      <button type="button" id="share">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="m16 6-4-4-4 4"/><path d="M12 2v13"/></svg>
+        Share
+      </button>
+    </nav>
+
+    <div class="details">
+      <a href="tel:+971501923116"><span>Mobile</span><span>+971 50 192 3116</span></a>
+      <a href="mailto:mahmoud.mohamed@meemdev.com"><span>Email</span><span>mahmoud.mohamed@meemdev.com</span></a>
+      <a href="https://meemdev.com" target="_blank" rel="noopener"><span>Company</span><span>meemdev.com</span></a>
+    </div>
+
+    <div class="qr">
+      <img src="qr.svg" alt="QR code linking to this card" width="104" height="104">
+      <p><strong>Scan to share</strong>Point a phone camera at the code to open this card.</p>
+    </div>
+  </section>
+  <footer>© <span id="y"></span> Meem Development</footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  const toast = document.getElementById('toast');
+  function say(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 2000);
+  }
+  document.getElementById('share').addEventListener('click', async () => {
+    const data = {
+      title: 'Mahmoud Salama · CEO, Meem Development',
+      text: 'Mahmoud Salama, CEO of Meem Development',
+      url: location.href.split('#')[0]
+    };
+    if (navigator.share) {
+      try { await navigator.share(data); } catch (_) { /* cancelled */ }
+    } else {
+      try { await navigator.clipboard.writeText(data.url); say('Link copied'); }
+      catch (_) { say(data.url); }
+    }
+  });
+</script>
+</body>
+</html>

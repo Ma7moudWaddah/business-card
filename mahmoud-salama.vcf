@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Salama;Mahmoud;;;
+FN:Mahmoud Salama
+ORG:Meem Development
+TITLE:CEO
+TEL;TYPE=CELL,VOICE:+971501923116
+EMAIL;TYPE=INTERNET,WORK:mahmoud.mohamed@meemdev.com
+URL;TYPE=WORK:https://meemdev.com
+NOTE:Digital card: https://ma7moudwaddah.github.io/business-card/
+END:VCARD
